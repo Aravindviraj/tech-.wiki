@@ -7,7 +7,7 @@
 
 
 
-# Introduction 
+#Introduction 
 The fiton service offers health and fitness information and is designed for educational and entertainment purposes only. You should consult your physician or general practitioner before beginning a new fitness program. You should not rely on this information as a substitute for, nor does it replace, professional medical advice, diagnosis, or treatment. If you have any concerns or questions about your health, you should always consult with a physician, general practitioner or other health-care professional. Do not disregard, avoid or delay obtaining medical or health related advice from your healthcare professional because of something you may have read on the fiton site or heard on the fiton service. The use of information provided through the fiton service is solely at your own risk.
 
 Do not engage in FitOn workouts if your physician or medical provider has instructed you not to engage in an exercise program. You should stop your workout and contact your physician if you experience any of the following symptoms: overheated, dizziness, fainting, fatigue, shortness of breath, or chest pain.
